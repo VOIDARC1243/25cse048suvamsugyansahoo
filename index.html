@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>INNOTECH</title>
+<meta name="claude:search" content="Dark, animated multi-scene landing page for the Innotech Club of the CSE Department, made for AVYAKT 5.0. A glowing red wireframe terrain stays behind every scene: a dotted INNOTECH wordmark, a water-ripple logo card, club facts, four domains (Web Development, AI/ML, Design, Competitive Programming) and a final Meet the club section.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg"></canvas>
+<div id="wm"><canvas id="fg"></canvas><div class="lbl"></div><div class="lbl"></div><div class="lbl"></div></div>
+
+<nav>
+  <a class="brand" href="#top">INNOTECH</a>
+  <div class="links"><a href="#top">Home</a><a href="#logo">Logo</a><a href="#about">About</a><a href="#domains">Domains</a><a href="#club">Club</a></div>
+</nav>
+<main id="scroll">
+<section id="top" class="scene s1">
+  <div class="spacer"></div>
+  <footer>
+    <p class="tag"><b>Pioneering tomorrow’s tech today.</b> The Innotech Club · CSE Department · AVYAKT 5.0.</p>
+    <div class="cta"><a class="btn" href="#club">Meet the club</a><a class="btn ghost" href="#domains">Our domains</a></div>
+  </footer>
+</section>
+
+<section id="logo" class="scene s2">
+  <div class="split">
+    <div>
+      <p class="eyebrow">02 — The mark</p>
+      <h2>Three shapes.<br>One identity.</h2>
+      <p class="lead">The official Innotech mark: interlocking yellow, blue and black forms above the line “Pioneering tomorrow’s tech today.” Move across the card and it ripples like water.</p>
+      <div class="sw"><span><i style="background:#fde00a"></i>Yellow</span><span><i style="background:#2f9de8"></i>Blue</span><span><i style="background:#151419;box-shadow:0 0 0 1px #555"></i>Black</span></div>
+      <p class="hint">MOVE · HOVER · TOUCH</p>
+    </div>
+    <div class="stage" id="stage"><div id="cwrap"><div id="card"><div id="cinner"><canvas id="rc"></canvas></div><div id="glare"><div id="spot"></div></div></div></div></div>
+  </div>
+</section>
+
+<section id="about" class="scene s4">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">03 — About</p>
+      <h2>Innotech Club</h2>
+      <p class="lead">The technology club of the CSE Department, featured on this page as part of <b>AVYAKT 5.0</b>. Its motto sits right in the logo: pioneering tomorrow’s tech today.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Club</dt><dd>Innotech Club</dd></div>
+      <div><dt>Department</dt><dd>CSE Department</dd></div>
+      <div><dt>Event</dt><dd>AVYAKT 5.0</dd></div>
+      <div><dt>Motto</dt><dd>Pioneering tomorrow’s tech today</dd></div>
+      <div><dt>Domains</dt><dd>Web Development · AI/ML · Design · Competitive Programming</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="domains" class="scene s5">
+  <div class="wrap">
+    <p class="eyebrow">04 — Domains</p>
+    <h2>Four ways to build the future.</h2>
+    <p class="lead">The domains showcased in the official brief. The notes below explain each field in general terms.</p>
+    <div class="grid4">
+      <article class="dom" style="--c:#fde00a"><b>&lt;/&gt;</b><h3>Web Development</h3><p>Building websites and web apps: the interfaces people see and the logic that powers them.</p><em>HTML · CSS · JavaScript</em></article>
+      <article class="dom" style="--c:#2f9de8"><b>AI</b><h3>AI / ML</h3><p>Teaching computers to learn from data, from simple models to systems that predict and recognise.</p><em>Python · Data · Models</em></article>
+      <article class="dom" style="--c:#ff3c00"><b>◆</b><h3>Design</h3><p>Shaping how products look and feel, through interfaces, identity and motion people enjoy.</p><em>UI/UX · Branding · Motion</em></article>
+      <article class="dom" style="--c:#ffffff"><b>{ }</b><h3>Competitive Programming</h3><p>Solving algorithmic problems against the clock to sharpen logic, speed and problem solving.</p><em>Algorithms · Data structures</em></article>
+    </div>
+  </div>
+</section>
+
+<section id="club" class="scene s3">
+  <div class="wrap">
+    <p class="eyebrow">05 — The club</p>
+    <h2>Meet the club</h2>
+    <p class="lead">Verified details from the organizers will appear here. Nothing below is guessed.</p>
+    <div class="grid4">
+      <div class="item"><i>INTRO</i><h3>Introduction</h3><p class="tbc">To be confirmed by the organizer</p></div>
+      <div class="item"><i>DOMAINS</i><h3>Official domains</h3><p>Web Development, AI/ML, Design and Competitive Programming, as suggested in the official brief.</p></div>
+      <div class="item"><i>SOCIAL</i><h3>Social links</h3><p class="tbc">To be confirmed by the organizer</p></div>
+      <div class="item"><i>CONTACT</i><h3>Contact</h3><p class="tbc">To be confirmed by the organizer</p></div>
+    </div>
+    <div class="cta"><a class="btn" href="https://github.com/Ruturaj998/ui_pirates/tree/main" target="_blank" rel="noopener">View on GitHub</a><a class="btn ghost" href="#top">Back to top</a></div>
+    <p class="copy-r">© INNOTECH · Innotech Club · CSE Department · AVYAKT 5.0</p>
+  </div>
+</section>
+</main>
+<div id="dots"><a href="#top" aria-label="Home"></a><a href="#logo" aria-label="Logo"></a><a href="#about" aria-label="About"></a><a href="#domains" aria-label="Domains"></a><a href="#club" aria-label="Meet the club"></a></div>
+
+
+<script src="logo.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
